@@ -1,20 +1,44 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=WELCOME+TO+MY+PROFILE&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Your+Subtitle+or+Professional+Tagline+Here&descAlignY=58&descColor=67e8f9&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=Mary+Wambui+Kariuki&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Computer+Science+Student%7cContent+Creator%7cPen+Tester%7cResearchist&descAlignY=58&descColor=67e8f9&animation=fadeIn" />
 </p>
 
-# Hi there, I'm [Mary Wambui Kariuki] 👋
+# Hi there, I'm Mary Wambui Kariuki 👋
 
-I am currently a fourth year at Strathmore University pursuing Bachelors in Informatics and Computer Science. I am focus on cybersecurity and the legal compliances that come with technology. I also do programming, video formatting and also photo formatting.
+🎓 A fourth-year Informatics and Computer Science student at Strathmore University passionate about building secure, intelligent, and impactful systems.
 
-- 🔭 **Current Focus:**I'm focused on my fourth year project that is based on AI in a mobile app program.
-- 🌱 **Learning & Exploration:** I'm currently diving into python heavily and a bit of javascript.
-- ⚡ **Core Interests:** Legal Compliances to Technology, Cybersecurity, Cloud Infrastructure, Software Developing
+My work sits at the intersection of Artificial Intelligence, Cybersecurity, Digital Forensics, and Technology Compliance. I enjoy solving real-world problems through research-driven development, secure architectures, and intelligent automation.
+
+Beyond software, I also explore video editing, photo editing, and digital content creation.
+
+- 🔭 **Current Focus**: Building Autocall, an AI-powered roadside assistance mobile app that intelligently connects motorists with nearby mechanics using machine learning, GPS tracking, route optimization, and NLP-powered review analysis.
+- 🧠 **Research Focus**: Artificial Intelligence, Recommendation Systems, NLP, Digital Trust Systems, and Cybersecurity Applications.
+- 🌱 **Learning & Exploration:** Advanced Python, JavaScript, Cloud Computing, AI model deployment.
+- ⚡ **Core Interests:** Cybersecurity, Digital Forensics, Ethical Hacking, Legal Compliance in Technology.
+- 🎯 **Career Goal**: To create secure and intelligent digital systems while bridging the gap between technological innovation and regulatory compliance.
 
 ---
+## 📜 Certifications & Research
+🎓 **Professional Certifications**
 
+✔ Digital Forensics
+✔ Penetration Testing
+✔ Ethical Hacking
+✔ Network Defense
+✔ Informed Consent
+✔ Good Clinical Practice (GCP)
+
+🔬 **Research & Analytical Skills**
+
+Academic and technical research writing, Literature review and gap analysis, Experimental research methodologies, Data acquisition and preprocessing, Machine Learning model training and validation, Natural Language Processing (NLP), Sentiment Analysis using RoBERTa, Requirements elicitation and systems analysis, Technical documentation and report writing
+
+---
 ## Technical Ecosystem
 
-*Tip: You can customize or add categories below to match your unique skillset. You can find more badge styles and icons at [Shields.io](https://shields.io/).*
+💻 Programming & Development
+📱 Mobile & Backend
+🤖 AI / ML / Research Stack
+🛡 Cybersecurity & Infrastructure
+🧰 Tools & Workflow
 
 ### Core Competencies & Core Stack
 <img src="https://img.shields.io/badge/[Technology_1]-3776AB?style=for-the-badge" /> <img src="https://img.shields.io/badge/[Technology_2]-F7DF1E?style=for-the-badge&logoColor=black" /> <img src="https://img.shields.io/badge/[Technology_3]-20232A?style=for-the-badge" />
