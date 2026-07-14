@@ -26,6 +26,7 @@ Beyond software, I also explore video editing, photo editing, and digital conten
 ✔ Network Defense
 ✔ Informed Consent
 ✔ Good Clinical Practice (GCP)
+✔ Cloud foundation
 
 🔬 **Research & Analytical Skills**
 
